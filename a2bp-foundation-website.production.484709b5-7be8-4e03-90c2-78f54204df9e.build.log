@@ -1,0 +1,20 @@
+2026-11-30T05:02:41.695Z	Initializing build environment...
+2026-11-30T05:02:51.790Z	Success: Finished initializing build environment
+2026-11-30T05:02:53.074Z	Cloning repository...
+2026-11-30T05:02:54.095Z	No build output detected to cache. Skipping.
+2026-11-30T05:02:54.095Z	No dependencies detected to cache. Skipping.
+2026-11-30T05:02:54.097Z	Detected the following tools from environment: 
+2026-11-30T05:02:54.362Z	Executing user deploy command: npx wrangler deploy
+2026-11-30T05:02:55.586Z	npm warn exec The following package was not found and will be installed: wrangler@4.169.1
+2026-11-30T05:03:03.742Z	npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+2026-11-30T05:03:08.368Z	
+2026-11-30T05:03:08.370Z	 ⛅️ wrangler 4.169.1
+2026-11-30T05:03:08.370Z	────────────────────
+2026-11-30T05:03:08.417Z	
+2026-11-30T05:03:08.417Z	Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
+2026-11-30T05:03:08.418Z	
+2026-11-30T05:03:08.462Z	✘ [ERROR] Could not detect a directory containing static files (e.g. html, css and js) for the project
+2026-11-30T05:03:08.463Z	
+2026-11-30T05:03:08.463Z	
+2026-11-30T05:03:08.475Z	🪵  Logs were written to "/opt/buildhome/.config/.wrangler/logs/wrangler-2026-11-30_05-03-08_264.log"
+2026-11-30T05:03:08.568Z	Failed: error occurred while running deploy command
